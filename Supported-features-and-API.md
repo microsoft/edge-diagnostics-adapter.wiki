@@ -1,4 +1,13 @@
-The Edge Diagnostics Adaptor implements the following API:
+The Edge Diagnostics Adaptor implements two endpoints:
+
+1. HTTP Endpoint
+2. Web Socket endpoint
+
+## HTTP endpoint
+See [HTTP endpoint](https://github.com/Microsoft/EdgeDiagnosticsAdapter/wiki/HTTP-endpoint) for details and supported API.
+
+## Chrome Debugger Protocol API
+The following API of the Chrome Debugger Protocol is supported: 
 
 | Area  | Method    |
 |-------|-----------|
