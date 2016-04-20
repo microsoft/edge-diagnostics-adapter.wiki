@@ -1,5 +1,8 @@
 The Edge Diagnostics Adaptor support the following requests on the HTTP server listening on the same port as the web socket connection..
 
+### GET /json/protocol
+
+Returns the `protocol.json` file to be used for feature detection.
 
 ### GET /json, GET /json/list
 
